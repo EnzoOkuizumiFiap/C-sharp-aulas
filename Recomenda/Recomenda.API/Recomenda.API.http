@@ -1,0 +1,6 @@
+@Recomenda.API_HostAddress = http://localhost:5063
+
+GET {{Recomenda.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
