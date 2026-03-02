@@ -1,8 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "huQMiZi2KQk=",
+  "dgSpecHash": "COFyG5rt0sU=",
   "success": true,
   "projectFilePath": "C:\\Users\\Enzo\\new_backup\\FIAP\\Advanced Business Development with .NET\\C-sharp-aulas\\Recomenda\\Recomenda.Application\\Recomenda.Application.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\Enzo\\.nuget\\packages\\bcrypt.net-next\\4.1.0\\bcrypt.net-next.4.1.0.nupkg.sha512"
+  ],
   "logs": []
 }

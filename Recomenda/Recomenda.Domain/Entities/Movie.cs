@@ -1,4 +1,5 @@
 ﻿using Recomenda.Domain.Common;
+using Recomenda.Domain.Enums;
 
 namespace Recomenda.Domain.Entities;
 
@@ -7,35 +8,12 @@ namespace Recomenda.Domain.Entities;
 //protected = Acesso restrito até classe pai
 //internal - somente no Assembly
 
-public class Movie : BaseEntity // Dois pontos extends e implements(Lembrete: I no começo da palavra);
+public class Movie : Content // Dois pontos extends e implements(Lembrete: I no começo da palavra);
 {
-    public string Name { get; private set; }
-    public string Description { get; private set; }
-    public DateTime LaunchDate { get; private set; }
-
-    public Movie(string name, string description, DateTime launchDate)
-    {
-        Name = name;
-
-        if (string.IsNullOrEmpty(description)) throw new Exception("Description is empty"); 
-        Description = description;
-
-        if (launchDate.Year < 1895) throw new Exception("Year must be greater than 1895");
-        LaunchDate = launchDate;
-        
-        Active = false;
-    }
-
-    public string GetFullName()
-    {
-        return $"{Name} - {CreatedAt}";
-    }
+    public bool WinOscar { get; private set; }
     
-    public string GetFullName2 => $"{Name} - {CreatedAt}";
-
-
-    public override string ToString()
+    public Movie(string name, string description, DateTime launchDate, bool winOscar, ContentTypeEnum contentTypeEnum) : base(name, description, launchDate, contentTypeEnum)
     {
-        return $"{Name} - {CreatedAt}";
+        WinOscar = winOscar;
     }
 }
