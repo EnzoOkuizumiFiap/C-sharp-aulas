@@ -12,7 +12,7 @@ public class Movie : Content // Dois pontos extends e implements(Lembrete: I no 
 {
     public bool WinOscar { get; private set; }
     
-    public Movie(string name, string description, DateTime launchDate, bool winOscar, ContentTypeEnum contentTypeEnum) : base(name, description, launchDate, contentTypeEnum)
+    public Movie(string name, string description, DateTime launchDate, bool winOscar, List<Genre> genres) : base(name, description, launchDate, genres)
     {
         WinOscar = winOscar;
     }

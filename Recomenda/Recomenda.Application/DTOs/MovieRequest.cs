@@ -24,6 +24,6 @@ public record MovieRequest(
 ) : ContentRequest(title, description, releaseDateTime)
 {
     // Poderiamos usar o AutoMapper, mas como será pago vamos usar na mão
-    public Movie ToDomain() => new Movie(title, description, releaseDateTime, false, contentType);
+    public Movie ToDomain() => new Movie(title, description, releaseDateTime, false, null);
 };
     

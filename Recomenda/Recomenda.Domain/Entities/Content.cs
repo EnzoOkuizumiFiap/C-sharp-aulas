@@ -1,4 +1,6 @@
-﻿using Recomenda.Domain.Common;
+﻿using System.Net.Mime;
+using Recomenda.Domain.Common;
+using Recomenda.Domain.Entities;
 using Recomenda.Domain.Enums;
 
 namespace Recomenda.Domain.Entities;
@@ -8,10 +10,12 @@ public class Content : BaseEntity
     public string Name { get; private set; }
     public string Description { get; private set; }
     public DateTime LaunchDate { get; private set; }
+    
+    public List<Genre> Genres { get; private set; }
 
-    public ContentTypeEnum? ContentType { get; private set; } //? - pode ser nulo
+    //public ContentTypeEnum? ContentType { get; private set; } //? - pode ser nulo
 
-    public Content(string name, string description, DateTime launchDate,  ContentTypeEnum contentType = ContentTypeEnum.Outros)
+    public Content(string name, string description, DateTime launchDate,  List<Genre> genres)
     {
         Name = name;
 
@@ -23,6 +27,6 @@ public class Content : BaseEntity
         
         Active = false;
 
-        ContentType = contentType;
+        Genres = genres;
     }
 }

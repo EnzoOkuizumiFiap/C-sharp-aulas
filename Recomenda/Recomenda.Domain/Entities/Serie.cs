@@ -1,16 +1,17 @@
-﻿using Recomenda.Domain.Enums;
+﻿using Recomenda.Domain.Entities;
 
-namespace Recomenda.Domain.Entities;
+namespace Recommenda.Domain.Entities;
 
-public class Series : Content
+public class Serie : Content
 {
     public int SeasonCount { get; private set; }
-    
+
     public int EpisodeCount { get; private set; }
     
-    public Series(string name, string description, DateTime launchDate, int episodeCount, int seasonCount) : base(name, description, launchDate)
+    public Serie(string name, string description, DateTime launchDate, int seasonCount, int episodeCount, List<Genre> genres) : base(name, description, launchDate, genres )
     {
         Validate(seasonCount, episodeCount);
+        
         EpisodeCount = episodeCount;
         SeasonCount = seasonCount;
     }
