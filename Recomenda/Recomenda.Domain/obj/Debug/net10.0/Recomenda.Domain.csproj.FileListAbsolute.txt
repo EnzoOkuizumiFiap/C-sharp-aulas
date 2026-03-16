@@ -1,0 +1,13 @@
+C:\Users\Enzo\new_backup\FIAP\Advanced Business Development with .NET\C-sharp-aulas\Recomenda\Recomenda.Domain\bin\Debug\net10.0\Recomenda.Domain.deps.json
+C:\Users\Enzo\new_backup\FIAP\Advanced Business Development with .NET\C-sharp-aulas\Recomenda\Recomenda.Domain\bin\Debug\net10.0\Recomenda.Domain.dll
+C:\Users\Enzo\new_backup\FIAP\Advanced Business Development with .NET\C-sharp-aulas\Recomenda\Recomenda.Domain\bin\Debug\net10.0\Recomenda.Domain.pdb
+C:\Users\Enzo\new_backup\FIAP\Advanced Business Development with .NET\C-sharp-aulas\Recomenda\Recomenda.Domain\obj\Debug\net10.0\Recomenda.Domain.csproj.AssemblyReference.cache
+C:\Users\Enzo\new_backup\FIAP\Advanced Business Development with .NET\C-sharp-aulas\Recomenda\Recomenda.Domain\obj\Debug\net10.0\Recomenda.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Enzo\new_backup\FIAP\Advanced Business Development with .NET\C-sharp-aulas\Recomenda\Recomenda.Domain\obj\Debug\net10.0\Recomenda.Domain.AssemblyInfoInputs.cache
+C:\Users\Enzo\new_backup\FIAP\Advanced Business Development with .NET\C-sharp-aulas\Recomenda\Recomenda.Domain\obj\Debug\net10.0\Recomenda.Domain.AssemblyInfo.cs
+C:\Users\Enzo\new_backup\FIAP\Advanced Business Development with .NET\C-sharp-aulas\Recomenda\Recomenda.Domain\obj\Debug\net10.0\Recomenda.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Enzo\new_backup\FIAP\Advanced Business Development with .NET\C-sharp-aulas\Recomenda\Recomenda.Domain\obj\Debug\net10.0\Recomenda.Domain.sourcelink.json
+C:\Users\Enzo\new_backup\FIAP\Advanced Business Development with .NET\C-sharp-aulas\Recomenda\Recomenda.Domain\obj\Debug\net10.0\Recomenda.Domain.dll
+C:\Users\Enzo\new_backup\FIAP\Advanced Business Development with .NET\C-sharp-aulas\Recomenda\Recomenda.Domain\obj\Debug\net10.0\refint\Recomenda.Domain.dll
+C:\Users\Enzo\new_backup\FIAP\Advanced Business Development with .NET\C-sharp-aulas\Recomenda\Recomenda.Domain\obj\Debug\net10.0\Recomenda.Domain.pdb
+C:\Users\Enzo\new_backup\FIAP\Advanced Business Development with .NET\C-sharp-aulas\Recomenda\Recomenda.Domain\obj\Debug\net10.0\ref\Recomenda.Domain.dll
