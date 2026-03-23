@@ -3,28 +3,66 @@ using Recomenda.Domain.Entities;
 
 namespace Recomenda.Application.Services;
 
-// Contém as interfaces e implementações da lógica de aplicação (casos de uso)
-public class MovieService
+/// <summary>
+/// Implementação dos serviços de negócio para o domínio de filmes.
+/// Responsável por criar, listar, buscar e remover filmes.
+/// </summary>
+public class MovieService : IMovieService
 {
     //A Lista _movies foi tipada como Movie (está em Domain/Entities/Movies.cs)
-    private List<Movie> _movies = [];
+    private readonly List<Movie> _movies = [];
+    
+    /// <inheritdoc />
+    public IReadOnlyList<MovieResponse> GetAll()
+    {
+        //select m.* from movies m
+        return _movies.Select(MovieResponse.FromDomain).ToList();
+    }
+    
+    /// <inheritdoc />
+    public MovieResponse? GetById(Guid id)
+    {
+        //select m.* from movie m where m.id = _id
+        var movie = _movies.Find(m => m.Id == id);
+        
+        return movie is null ? null : MovieResponse.FromDomain(movie);
+    }
 
+    /// <inheritdoc />
     //CRUD - Create / MovieRequest faz a validação dos dados
     public MovieResponse Create(MovieRequest request)
     {
         // Se Title do Movie existe ele manda um Exception, caso não, adiciona a Movie na lista _movies.
-        if(Exists(request.titleM)) throw new Exception("Movie title already exists");
+        if (ExistsByTitle(request.titleM)) throw new InvalidOperationException("Já existe um filme com este título");
+        
         // Converte DTO (MovieRequest) em uma Entidade (Movie) para ser compatível com o tipo da lista _movies.
-        _movies.Add(request.ToDomain());
+        var movie = request.ToDomain();
+        
+        // Insert into movies ()
+        _movies.Add(movie);
 
         // Retorna Id e Title do Movie
-        return new MovieResponse(Guid.NewGuid(), request.titleM);
+        return MovieResponse.FromDomain(movie);
     }
 
-    public bool Exists(string title)
+    /// <inheritdoc />
+    public bool ExistsByTitle(string title)
     {
-        // x -> percorre a lista de _movies (por meio do Count)
-        // x.Name == title -> Em seguida compara com o title que foi passado na requisição 
-        return _movies.Count(x => x.Name == title) > 0;
+        //select m.* from movies m where uppercase(m.title) = uppercase(_title)
+        return _movies.Exists(m => m.Name.Equals(title, StringComparison.OrdinalIgnoreCase));
+    }
+
+    /// <inheritdoc />
+    public bool ExistsById(Guid id)
+    {
+        //select * from movies where id == _id
+        return _movies.Exists(m => m.Id == id);
+    }
+
+    /// <inheritdoc />
+    public bool Delete(Guid id)
+    {
+        //DELETE FROM MOVIES where id = _id
+        return _movies.RemoveAll(m => m.Id == id) > 0;
     }
 }

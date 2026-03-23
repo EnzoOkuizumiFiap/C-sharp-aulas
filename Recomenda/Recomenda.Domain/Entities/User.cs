@@ -1,8 +1,7 @@
 ﻿using Recomenda.Domain.Common;
-using Recomenda.Domain.Entities;
 using Recommenda.Domain.Helpers;
 
-namespace Recommenda.Domain.Entities;
+namespace Recomenda.Domain.Entities;
 
 public class User : BaseEntity
 {

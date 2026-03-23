@@ -1,4 +1,6 @@
+using Microsoft.EntityFrameworkCore;
 using Recomenda.Application.Services;
+using Recomenda.infrastructure.Persistence;
 
 namespace Recomenda.API;
 
@@ -10,7 +12,13 @@ public class Program
 
         // Add services to the container.
 
-        builder.Services.AddScoped<MovieService>();
+        builder.Services.AddDbContext<RecomendaContext>(options =>
+        {
+            options.UseOracle(builder.Configuration.GetConnectionString("RecomendaOracle"));
+            //options.UseMySql(builder.Configuration.GetConnectionString("RecomendaMYSQL"));
+        });
+
+        builder.Services.AddScoped<IMovieService, MovieService>();
 
         builder.Services.AddControllers();
         // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
