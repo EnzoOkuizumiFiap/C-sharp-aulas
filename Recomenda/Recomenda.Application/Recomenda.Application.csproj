@@ -8,7 +8,6 @@
 
     <ItemGroup>
       <ProjectReference Include="..\Recomenda.Domain\Recomenda.Domain.csproj" />
-      <ProjectReference Include="..\Recomenda.infrastructure\Recomenda.infrastructure.csproj" />
     </ItemGroup>
 
 </Project>

@@ -1,6 +1,8 @@
-﻿namespace Recomenda.Domain.Entities;
+﻿using Recomenda.Domain.Common;
 
-public class UserConfiguration
+namespace Recomenda.Domain.Entities;
+
+public class UserConfiguration : BaseEntity
 {
     public string Theme { get; private set; } = "Dark";
 
@@ -13,4 +15,5 @@ public class UserConfiguration
     {
         UserId = userId;
     }
+
 }

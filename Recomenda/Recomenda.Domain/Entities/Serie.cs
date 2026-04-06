@@ -1,6 +1,5 @@
-﻿using Recomenda.Domain.Entities;
-
-namespace Recommenda.Domain.Entities;
+﻿
+namespace Recomenda.Domain.Entities;
 
 public class Serie : Content
 {

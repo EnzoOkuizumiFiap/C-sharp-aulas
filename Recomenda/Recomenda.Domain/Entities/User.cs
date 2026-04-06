@@ -1,5 +1,5 @@
 ﻿using Recomenda.Domain.Common;
-using Recommenda.Domain.Helpers;
+using Recomenda.Domain.Helpers;
 
 namespace Recomenda.Domain.Entities;
 
@@ -10,7 +10,7 @@ public class User : BaseEntity
     private DateOnly SetBirhDate { get;  set; }
     public string Password { get; private set; }
     private string Salt { get; set; }
-    
+
     //1..N
     public List<Rating> Ratings { get; private set; }
 

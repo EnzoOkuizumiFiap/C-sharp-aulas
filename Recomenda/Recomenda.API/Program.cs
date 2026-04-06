@@ -1,6 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using Recomenda.Application.Services;
-using Recomenda.infrastructure.Persistence;
+using Recomenda.Infrastructure;
+using Recomenda.Infrastructure.Persistence;
 
 namespace Recomenda.API;
 
@@ -14,11 +15,15 @@ public class Program
 
         builder.Services.AddDbContext<RecomendaContext>(options =>
         {
-            options.UseOracle(builder.Configuration.GetConnectionString("RecomendaOracle"));
-            //options.UseMySql(builder.Configuration.GetConnectionString("RecomendaMYSQL"));
+            // Conexão com o MySQL
+            //var connectionString = builder.Configuration.GetConnectionString("RecommendaMySQL");
+            //options.UseMySql(connectionString,ServerVersion.AutoDetect(connectionString));
+            
+            // Conexão com o Oracle
+            options.UseOracle(builder.Configuration.GetConnectionString("RecommendaOracle"));
         });
 
-        builder.Services.AddScoped<IMovieService, MovieService>();
+        builder.Services.AddScoped<IMovieRepository, MovieRepository>();
 
         builder.Services.AddControllers();
         // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi

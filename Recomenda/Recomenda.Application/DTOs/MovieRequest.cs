@@ -28,8 +28,14 @@ public record MovieRequest(
     // Poderiamos usar o AutoMapper, mas como será pago vamos usar na mão
     
     // O DTO recebe os dados do Movie (title, description, releaseDateTime), mas no ToDomain(), você fixa o 'false' e o [] que o Domain exige:
-    public Movie ToDomain() => new Movie(title, description, releaseDateTime, false, []);
-    
+    public Movie ToDomain() => new Movie(
+                                    title, 
+                                    description, 
+                                    releaseDateTime,
+                                    false,
+                                    false,
+                                    []);
+
     /* Lembrete: Isso é um método!
      Forma tradicional de se fazer:
      

@@ -2,10 +2,11 @@
 
 namespace Recomenda.Application.Services;
 
+
 /// <summary>
-/// Define as operações de negócio para o domínio de filmes.
+/// Define as operações de repositório para o domínio de filmes.
 /// </summary>
-public interface IMovieService
+public interface IMovieRepository
 {
     /// <summary>
     /// Retorna todos os filmes cadastrados.

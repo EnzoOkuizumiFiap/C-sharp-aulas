@@ -16,15 +16,15 @@ namespace Recomenda.API.Controllers;
 [ApiController]
 public class MovieController : ControllerBase
 {
-    private readonly IMovieService _movieService;
+    private readonly IMovieRepository _movieRepository;
 
     /// <summary>
     /// Inicializa o controller com o serviço de filmes.
     /// </summary>
-    /// <param name="movieService">Implementação do serviço de filmes (injetado via DI).</param>
-    public MovieController(IMovieService movieService)
+    /// <param name="movieRepository">Implementação do repositório de filmes (injetado via DI).</param>
+    public MovieController(IMovieRepository movieRepository)
     {
-        _movieService = movieService;
+        _movieRepository = movieRepository;
     }
 
     /// <summary>
@@ -34,7 +34,7 @@ public class MovieController : ControllerBase
     [HttpGet]
     public IActionResult GetAll()
     {
-        var movies = _movieService.GetAll();
+        var movies = _movieRepository.GetAll();
         return Ok(movies);
     }
 
@@ -46,7 +46,7 @@ public class MovieController : ControllerBase
     [HttpGet("{id:guid}")]
     public IActionResult GetById(Guid id)
     {
-        var movie = _movieService.GetById(id);
+        var movie = _movieRepository.GetById(id);
         if (movie is null)
             return NotFound();
 
@@ -63,7 +63,7 @@ public class MovieController : ControllerBase
     {
         try
         {
-            var movie = _movieService.Create(request);
+            var movie = _movieRepository.Create(request);
             return Ok(movie);
         }
         catch (InvalidOperationException ex)
@@ -80,9 +80,10 @@ public class MovieController : ControllerBase
     [HttpDelete("{id:guid}")]
     public IActionResult Delete(Guid id)
     {
-        if (!_movieService.Delete(id))
+        if (!_movieRepository.Delete(id))
             return NotFound();
 
         return NoContent();
     }
 }
+

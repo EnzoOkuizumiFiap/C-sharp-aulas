@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Recomenda.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d42e13e9845917ee37170a511a0a01b7f9076578")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+66f90617edb60c344bec791bd9138cad51a9d7af")]
 [assembly: System.Reflection.AssemblyProductAttribute("Recomenda.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Recomenda.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

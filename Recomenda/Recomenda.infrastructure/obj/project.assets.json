@@ -444,6 +444,19 @@
           "buildTransitive/net6.0/_._": {}
         }
       },
+      "Recomenda.Application/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "Recomenda.Domain": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Recomenda.Application.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Recomenda.Application.dll": {}
+        }
+      },
       "Recomenda.Domain/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v10.0",
@@ -1177,6 +1190,11 @@
         "useSharedDesignerContext.txt"
       ]
     },
+    "Recomenda.Application/1.0.0": {
+      "type": "project",
+      "path": "../Recomenda.Application/Recomenda.Application.csproj",
+      "msbuildProject": "../Recomenda.Application/Recomenda.Application.csproj"
+    },
     "Recomenda.Domain/1.0.0": {
       "type": "project",
       "path": "../Recomenda.Domain/Recomenda.Domain.csproj",
@@ -1188,6 +1206,7 @@
       "Microsoft.EntityFrameworkCore >= 10.0.5",
       "Oracle.EntityFrameworkCore >= 10.23.26100",
       "Pomelo.EntityFrameworkCore.MySql >= 9.0.0",
+      "Recomenda.Application >= 1.0.0",
       "Recomenda.Domain >= 1.0.0"
     ]
   },
@@ -1216,6 +1235,9 @@
         "net10.0": {
           "targetAlias": "net10.0",
           "projectReferences": {
+            "C:\\Users\\Enzo\\new_backup\\FIAP\\Advanced Business Development with .NET\\C-sharp-aulas\\Recomenda\\Recomenda.Application\\Recomenda.Application.csproj": {
+              "projectPath": "C:\\Users\\Enzo\\new_backup\\FIAP\\Advanced Business Development with .NET\\C-sharp-aulas\\Recomenda\\Recomenda.Application\\Recomenda.Application.csproj"
+            },
             "C:\\Users\\Enzo\\new_backup\\FIAP\\Advanced Business Development with .NET\\C-sharp-aulas\\Recomenda\\Recomenda.Domain\\Recomenda.Domain.csproj": {
               "projectPath": "C:\\Users\\Enzo\\new_backup\\FIAP\\Advanced Business Development with .NET\\C-sharp-aulas\\Recomenda\\Recomenda.Domain\\Recomenda.Domain.csproj"
             }

@@ -1,4 +1,4 @@
-﻿namespace Recommenda.Domain.Helpers;
+﻿namespace Recomenda.Domain.Helpers;
 
 public static class HashHelper
 {

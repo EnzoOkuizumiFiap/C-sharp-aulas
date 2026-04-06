@@ -1,15 +1,23 @@
-﻿namespace Recomenda.Domain.Entities;
+﻿using Recomenda.Domain.Common;
 
-public class Genre
+namespace Recomenda.Domain.Entities;
+
+//Genres
+public class Genre: BaseEntity
 {
-    public string Name { get; private set; }
+    public string Name { get; private set; } = string.Empty;
     
-    public string Description { get; private set; }
-    
-    //N..N
-    public List<Content> Contents { get; set; }
+    public string Description { get; private set; } = string.Empty;
 
-    public Genre(string name, string description)
+
+    //N..N
+    public List<Content> Contents { get; set; } = [];
+
+    private Genre()
+    {
+    }
+
+    public Genre(string name,string description)
     {
         Name = name;
         Description = description;
